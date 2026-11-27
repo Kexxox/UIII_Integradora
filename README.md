@@ -1,8 +1,8 @@
 # Hotel Connect
 
 Sistema para la gestión operativa y reservación hotelera en línea.
-Proyecto integrador de **Estructura de Datos** · Grupo 4C · UTEZ
-Docente: Nélida Barón Pérez
+Proyecto integrador de **Desarrollo de Aplicaciones Móviles** · Grupo 4C · UTEZ
+Docente: Derick Axel Lagunes Ramírez
 
 ## Integrantes
 
